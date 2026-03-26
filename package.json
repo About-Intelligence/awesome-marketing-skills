@@ -1,0 +1,19 @@
+{
+  "name": "awsome-marketing-skills",
+  "version": "1.0.0",
+  "description": "Open-source AI marketing skills for Claude, ChatGPT, Cursor, and Manus. Browse them at [soku.ai/skills](https://soku.ai/skills).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^0.80.0",
+    "@types/node": "^25.5.0",
+    "gray-matter": "^4.0.3",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}
