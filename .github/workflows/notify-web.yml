@@ -1,0 +1,20 @@
+name: Notify Website Rebuild
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "skills.json"
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Trigger nex-studio rebuild
+        uses: peter-evans/repository-dispatch@v3
+        with:
+          token: ${{ secrets.NEX_STUDIO_DISPATCH_TOKEN }}
+          repository: About-Intelligence/nex-studio
+          event-type: skills-updated
+          client-payload: '{"source": "awsome-marketing-skills"}'

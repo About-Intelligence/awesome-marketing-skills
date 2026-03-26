@@ -1,0 +1,1643 @@
+[
+  {
+    "slug": "ab-test-analysis",
+    "title": "AB Test Analysis",
+    "description": "Analyze A/B test results with statistical significance, sample size validation, confidence intervals, and ship/extend/stop recommendations.",
+    "category": "CRO",
+    "tags": [
+      "test",
+      "analysis",
+      "ab-test-analysis",
+      "context",
+      "instructions",
+      "further-reading"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "avatarUrl": "https://github.com/phuryn.png"
+    },
+    "relatedSlugs": [
+      "ab-test-setup",
+      "cohort-analysis",
+      "analytics-tracking",
+      "north-star-metric"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install ab-test-analysis",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/ab-test-analysis"
+  },
+  {
+    "slug": "ab-test-setup",
+    "title": "AB Test Setup",
+    "description": "Plan, design, or implement an A/B test or experiment.",
+    "category": "CRO",
+    "tags": [
+      "test",
+      "setup",
+      "initial-assessment",
+      "core-principles",
+      "1-start-with-a-hypothesis",
+      "2-test-one-thing"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "page-cro",
+      "analytics-tracking",
+      "copywriting"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install ab-test-setup",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/ab-test-setup"
+  },
+  {
+    "slug": "ad-creative",
+    "title": "Ad Creative",
+    "description": "Generate, iterate, or scale ad creative — headlines, descriptions, primary text, or full ad variations — for any paid advertising platform.",
+    "category": "Paid & Measurement",
+    "tags": [
+      "creative",
+      "before-starting",
+      "1-platform-format",
+      "2-product-offer",
+      "3-audience-intent",
+      "5-constraints"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "paid-ads",
+      "copywriting",
+      "ab-test-setup",
+      "marketing-psychology",
+      "copy-editing"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install ad-creative",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/ad-creative"
+  },
+  {
+    "slug": "ai-seo",
+    "title": "AI SEO",
+    "description": "Optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers.",
+    "category": "SEO & Strategy",
+    "tags": [
+      "seo",
+      "before-starting",
+      "1-current-ai-visibility",
+      "2-content-domain",
+      "3-goals",
+      "4-competitive-landscape"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "seo-audit",
+      "schema-markup",
+      "content-strategy",
+      "competitor-alternatives",
+      "programmatic-seo",
+      "copywriting"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install ai-seo",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/ai-seo"
+  },
+  {
+    "slug": "analytics-tracking",
+    "title": "Analytics Tracking",
+    "description": "Set up, improve, or audit analytics tracking and measurement.",
+    "category": "Paid & Measurement",
+    "tags": [
+      "analytics",
+      "tracking",
+      "initial-assessment",
+      "core-principles",
+      "2-start-with-the-questions",
+      "3-name-things-consistently"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "ab-test-setup",
+      "seo-audit",
+      "page-cro",
+      "revops"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install analytics-tracking",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/analytics-tracking"
+  },
+  {
+    "slug": "beachhead-segment",
+    "title": "Beachhead Segment",
+    "description": "Identify the first beachhead market segment for a product launch.",
+    "category": "SEO & Strategy",
+    "tags": [
+      "beachhead",
+      "segment",
+      "overview",
+      "when-to-use",
+      "key-evaluation-criteria",
+      "1-burning-pain-point"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "avatarUrl": "https://github.com/phuryn.png"
+    },
+    "relatedSlugs": [
+      "ideal-customer-profile",
+      "gtm-strategy",
+      "positioning-ideas",
+      "product-marketing-context"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install beachhead-segment",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/beachhead-segment"
+  },
+  {
+    "slug": "churn-prevention",
+    "title": "Churn Prevention",
+    "description": "Reduce churn, build cancellation flows, set up save offers, recover failed payments, or implement retention strategies.",
+    "category": "Growth & Retention",
+    "tags": [
+      "churn",
+      "prevention",
+      "before-starting",
+      "1-current-churn-situation",
+      "2-billing-platform",
+      "3-product-usage-data"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "email-sequence",
+      "paywall-upgrade-cro",
+      "pricing-strategy",
+      "onboarding-cro",
+      "analytics-tracking",
+      "ab-test-setup"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install churn-prevention",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/churn-prevention"
+  },
+  {
+    "slug": "cohort-analysis",
+    "title": "Cohort Analysis",
+    "description": "Perform cohort analysis on user engagement data — retention curves, feature adoption trends, and segment-level insights.",
+    "category": "Paid & Measurement",
+    "tags": [
+      "cohort",
+      "analysis",
+      "purpose",
+      "how-it-works",
+      "step-3-create-visualizations",
+      "usage-examples"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "avatarUrl": "https://github.com/phuryn.png"
+    },
+    "relatedSlugs": [
+      "ab-test-analysis",
+      "churn-prevention",
+      "north-star-metric",
+      "analytics-tracking"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install cohort-analysis",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/cohort-analysis"
+  },
+  {
+    "slug": "cold-email",
+    "title": "Cold Email",
+    "description": "Write B2B cold emails and follow-up sequences that get replies.",
+    "category": "Sales GTM",
+    "tags": [
+      "cold",
+      "email",
+      "before-writing",
+      "writing-principles",
+      "one-ask-low-friction",
+      "voice-tone"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "copywriting",
+      "email-sequence",
+      "social-content",
+      "product-marketing-context",
+      "revops"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install cold-email",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/cold-email"
+  },
+  {
+    "slug": "competitive-battlecard",
+    "title": "Competitive Battlecard",
+    "description": "Create sales-ready competitive battlecards comparing your product against a specific competitor — positioning, feature comparison, objection handling, and win/loss patterns.",
+    "category": "Sales GTM",
+    "tags": [
+      "competitive",
+      "battlecard",
+      "competitive-battlecard",
+      "context",
+      "instructions",
+      "further-reading"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "avatarUrl": "https://github.com/phuryn.png"
+    },
+    "relatedSlugs": [
+      "competitor-alternatives",
+      "sales-enablement",
+      "positioning-ideas",
+      "gtm-strategy"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install competitive-battlecard",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/competitive-battlecard"
+  },
+  {
+    "slug": "competitor-alternatives",
+    "title": "Competitor Alternatives",
+    "description": "Create competitor comparison or alternative pages for SEO and sales enablement.",
+    "category": "Sales GTM",
+    "tags": [
+      "competitor",
+      "alternatives",
+      "initial-assessment",
+      "core-principles",
+      "1-honesty-builds-trust",
+      "2-depth-over-surface"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "programmatic-seo",
+      "copywriting",
+      "seo-audit",
+      "schema-markup",
+      "sales-enablement"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install competitor-alternatives",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/competitor-alternatives"
+  },
+  {
+    "slug": "content-strategy",
+    "title": "Content Strategy",
+    "description": "Plan a content strategy, decide what content to create, or figure out what topics to cover.",
+    "category": "SEO & Strategy",
+    "tags": [
+      "content",
+      "strategy",
+      "before-planning",
+      "1-business-context",
+      "2-customer-research",
+      "3-current-state"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "copywriting",
+      "seo-audit",
+      "ai-seo",
+      "programmatic-seo",
+      "site-architecture",
+      "email-sequence",
+      "social-content"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install content-strategy",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/content-strategy"
+  },
+  {
+    "slug": "copy-editing",
+    "title": "Copy Editing",
+    "description": "Edit, review, or improve existing marketing copy.",
+    "category": "Content & Copy",
+    "tags": [
+      "copy",
+      "editing",
+      "core-philosophy",
+      "the-seven-sweeps-framework",
+      "sweep-1-clarity",
+      "sweep-2-voice-and-tone"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "copywriting",
+      "page-cro",
+      "marketing-psychology",
+      "ab-test-setup"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install copy-editing",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/copy-editing"
+  },
+  {
+    "slug": "copywriting",
+    "title": "Copywriting",
+    "description": "Write, rewrite, or improve marketing copy for any page — including homepage, landing pages, pricing pages, feature pages, about pages, or product pages.",
+    "category": "Content & Copy",
+    "tags": [
+      "copywriting",
+      "before-writing",
+      "1-page-purpose",
+      "2-audience",
+      "3-productoffer",
+      "4-context"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "copy-editing",
+      "page-cro",
+      "email-sequence",
+      "popup-cro",
+      "ab-test-setup"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install copywriting",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/copywriting"
+  },
+  {
+    "slug": "email-sequence",
+    "title": "Email Sequence",
+    "description": "Create or optimize an email sequence, drip campaign, automated email flow, or lifecycle email program.",
+    "category": "Growth & Retention",
+    "tags": [
+      "email",
+      "sequence",
+      "initial-assessment",
+      "core-principles",
+      "1-one-email-one-job",
+      "2-value-before-ask"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "lead-magnets",
+      "churn-prevention",
+      "onboarding-cro",
+      "copywriting",
+      "ab-test-setup",
+      "popup-cro",
+      "revops"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install email-sequence",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/email-sequence"
+  },
+  {
+    "slug": "form-cro",
+    "title": "Form CRO",
+    "description": "Optimize any form that is NOT signup/registration — including lead capture forms, contact forms, demo request forms, application forms, survey forms, or checkout forms.",
+    "category": "CRO",
+    "tags": [
+      "form",
+      "cro",
+      "initial-assessment",
+      "core-principles",
+      "1-every-field-has-a-cost",
+      "2-value-must-exceed-effort"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "signup-flow-cro",
+      "popup-cro",
+      "page-cro",
+      "ab-test-setup"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install form-cro",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/form-cro"
+  },
+  {
+    "slug": "free-tool-strategy",
+    "title": "Free Tool Strategy",
+    "description": "Plan, evaluate, or build a free tool for marketing purposes — lead generation, SEO value, or brand awareness.",
+    "category": "Growth & Retention",
+    "tags": [
+      "free",
+      "tool",
+      "strategy",
+      "initial-assessment",
+      "core-principles",
+      "1-solve-a-real-problem"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "lead-magnets",
+      "page-cro",
+      "seo-audit",
+      "analytics-tracking",
+      "email-sequence"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install free-tool-strategy",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/free-tool-strategy"
+  },
+  {
+    "slug": "growth-loops",
+    "title": "Growth Loops",
+    "description": "Identify growth loops (flywheels) for sustainable traction.",
+    "category": "Growth & Retention",
+    "tags": [
+      "growth",
+      "loops",
+      "overview",
+      "when-to-use",
+      "the-5-growth-loop-types",
+      "1-viral-loop"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "avatarUrl": "https://github.com/phuryn.png"
+    },
+    "relatedSlugs": [
+      "referral-program",
+      "gtm-motions",
+      "north-star-metric",
+      "free-tool-strategy"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install growth-loops",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/growth-loops"
+  },
+  {
+    "slug": "gtm-motions",
+    "title": "GTM Motions",
+    "description": "Identify the best GTM motions and tools across 7 motion types: Inbound, Outbound, Paid Digital, Community, Partners, ABM, and PLG.",
+    "category": "Sales GTM",
+    "tags": [
+      "gtm",
+      "motions",
+      "overview",
+      "when-to-use",
+      "the-7-gtm-motions",
+      "1-inbound-marketing"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "avatarUrl": "https://github.com/phuryn.png"
+    },
+    "relatedSlugs": [
+      "gtm-strategy",
+      "ideal-customer-profile",
+      "pricing-strategy",
+      "growth-loops"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install gtm-motions",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/gtm-motions"
+  },
+  {
+    "slug": "gtm-strategy",
+    "title": "GTM Strategy",
+    "description": "Create a go-to-market strategy covering marketing channels, messaging, success metrics, and launch timeline.",
+    "category": "Sales GTM",
+    "tags": [
+      "gtm",
+      "strategy",
+      "overview",
+      "when-to-use",
+      "how-it-works",
+      "step-1-gather-research-data"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "avatarUrl": "https://github.com/phuryn.png"
+    },
+    "relatedSlugs": [
+      "launch-strategy",
+      "gtm-motions",
+      "ideal-customer-profile",
+      "beachhead-segment",
+      "positioning-ideas"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install gtm-strategy",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/gtm-strategy"
+  },
+  {
+    "slug": "ideal-customer-profile",
+    "title": "Ideal Customer Profile",
+    "description": "Identify the Ideal Customer Profile (ICP) from research data with demographics, behaviors, JTBD, and needs.",
+    "category": "SEO & Strategy",
+    "tags": [
+      "ideal",
+      "customer",
+      "profile",
+      "overview",
+      "when-to-use",
+      "icp-framework-components"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "avatarUrl": "https://github.com/phuryn.png"
+    },
+    "relatedSlugs": [
+      "beachhead-segment",
+      "product-marketing-context",
+      "gtm-strategy",
+      "positioning-ideas"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install ideal-customer-profile",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/ideal-customer-profile"
+  },
+  {
+    "slug": "launch-strategy",
+    "title": "Launch Strategy",
+    "description": "Plan a product launch, feature announcement, or release strategy.",
+    "category": "Growth & Retention",
+    "tags": [
+      "launch",
+      "strategy",
+      "before-starting",
+      "core-philosophy",
+      "the-orb-framework",
+      "owned-channels"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "marketing-ideas",
+      "email-sequence",
+      "page-cro",
+      "marketing-psychology",
+      "programmatic-seo",
+      "sales-enablement"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install launch-strategy",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/launch-strategy"
+  },
+  {
+    "slug": "lead-magnets",
+    "title": "Lead Magnets",
+    "description": "Create, plan, or optimize a lead magnet for email capture or lead generation.",
+    "category": "Growth & Retention",
+    "tags": [
+      "lead",
+      "magnets",
+      "before-planning",
+      "1-business-context",
+      "2-current-lead-generation",
+      "3-content-assets"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "free-tool-strategy",
+      "copywriting",
+      "email-sequence",
+      "page-cro",
+      "popup-cro",
+      "form-cro",
+      "content-strategy",
+      "analytics-tracking",
+      "paid-ads",
+      "social-content"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install lead-magnets",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/lead-magnets"
+  },
+  {
+    "slug": "marketing-ideas",
+    "title": "Marketing Ideas",
+    "description": "When the user needs marketing ideas, inspiration, or strategies for their SaaS or software product.",
+    "category": "SEO & Strategy",
+    "tags": [
+      "marketing",
+      "ideas",
+      "how-to-use-this-skill",
+      "implementation-tips",
+      "by-stage",
+      "by-budget"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "programmatic-seo",
+      "competitor-alternatives",
+      "email-sequence",
+      "free-tool-strategy",
+      "referral-program"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install marketing-ideas",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/marketing-ideas"
+  },
+  {
+    "slug": "marketing-psychology",
+    "title": "Marketing Psychology",
+    "description": "Apply psychological principles, mental models, or behavioral science to marketing.",
+    "category": "Content & Copy",
+    "tags": [
+      "marketing",
+      "psychology",
+      "how-to-use-this-skill",
+      "foundational-thinking-models",
+      "first-principles",
+      "jobs-to-be-done"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "page-cro",
+      "copywriting",
+      "popup-cro",
+      "ab-test-setup"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install marketing-psychology",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/marketing-psychology"
+  },
+  {
+    "slug": "north-star-metric",
+    "title": "North Star Metric",
+    "description": "Define a North Star Metric and 3-5 supporting input metrics that form a metrics constellation.",
+    "category": "Paid & Measurement",
+    "tags": [
+      "north",
+      "star",
+      "metric",
+      "domain-context",
+      "when-to-use",
+      "the-three-business-games"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "avatarUrl": "https://github.com/phuryn.png"
+    },
+    "relatedSlugs": [
+      "analytics-tracking",
+      "ab-test-analysis",
+      "cohort-analysis",
+      "growth-loops"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install north-star-metric",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/north-star-metric"
+  },
+  {
+    "slug": "onboarding-cro",
+    "title": "Onboarding CRO",
+    "description": "Optimize post-signup onboarding, user activation, first-run experience, or time-to-value.",
+    "category": "CRO",
+    "tags": [
+      "onboarding",
+      "cro",
+      "initial-assessment",
+      "core-principles",
+      "1-time-to-value-is-everything",
+      "2-one-goal-per-session"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "signup-flow-cro",
+      "email-sequence",
+      "paywall-upgrade-cro",
+      "ab-test-setup"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install onboarding-cro",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/onboarding-cro"
+  },
+  {
+    "slug": "page-cro",
+    "title": "Page CRO",
+    "description": "Optimize, improve, or increase conversions on any marketing page — including homepage, landing pages, pricing pages, feature pages, or blog posts.",
+    "category": "CRO",
+    "tags": [
+      "page",
+      "cro",
+      "initial-assessment",
+      "cro-analysis-framework",
+      "2-headline-effectiveness",
+      "6-objection-handling"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "signup-flow-cro",
+      "form-cro",
+      "popup-cro",
+      "copywriting",
+      "ab-test-setup"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install page-cro",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/page-cro"
+  },
+  {
+    "slug": "paid-ads",
+    "title": "Paid Ads",
+    "description": "When the user wants help with paid advertising campaigns on Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X, or other ad platforms.",
+    "category": "Paid & Measurement",
+    "tags": [
+      "paid",
+      "ads",
+      "before-starting",
+      "1-campaign-goals",
+      "2-product-offer",
+      "3-audience"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "ad-creative",
+      "copywriting",
+      "analytics-tracking",
+      "ab-test-setup",
+      "page-cro"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install paid-ads",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/paid-ads"
+  },
+  {
+    "slug": "paywall-upgrade-cro",
+    "title": "Paywall Upgrade CRO",
+    "description": "Create or optimize in-app paywalls, upgrade screens, upsell modals, or feature gates.",
+    "category": "CRO",
+    "tags": [
+      "paywall",
+      "upgrade",
+      "cro",
+      "initial-assessment",
+      "core-principles",
+      "1-value-before-ask"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "churn-prevention",
+      "page-cro",
+      "onboarding-cro",
+      "ab-test-setup"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install paywall-upgrade-cro",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/paywall-upgrade-cro"
+  },
+  {
+    "slug": "popup-cro",
+    "title": "Popup CRO",
+    "description": "Create or optimize popups, modals, overlays, slide-ins, or banners for conversion purposes.",
+    "category": "CRO",
+    "tags": [
+      "popup",
+      "cro",
+      "initial-assessment",
+      "core-principles",
+      "1-timing-is-everything",
+      "2-value-must-be-obvious"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "lead-magnets",
+      "form-cro",
+      "page-cro",
+      "email-sequence",
+      "ab-test-setup"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install popup-cro",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/popup-cro"
+  },
+  {
+    "slug": "positioning-ideas",
+    "title": "Positioning Ideas",
+    "description": "Brainstorm product positioning ideas differentiated from competitors.",
+    "category": "Content & Copy",
+    "tags": [
+      "positioning",
+      "ideas",
+      "when-to-use",
+      "prompt",
+      "tips-for-best-results",
+      "further-reading"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "avatarUrl": "https://github.com/phuryn.png"
+    },
+    "relatedSlugs": [
+      "value-prop-statements",
+      "product-marketing-context",
+      "competitive-battlecard",
+      "copywriting"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install positioning-ideas",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/positioning-ideas"
+  },
+  {
+    "slug": "pricing-strategy",
+    "title": "Pricing Strategy",
+    "description": "When the user wants help with pricing decisions, packaging, or monetization strategy.",
+    "category": "Growth & Retention",
+    "tags": [
+      "pricing",
+      "strategy",
+      "before-starting",
+      "1-business-context",
+      "2-value-competition",
+      "3-current-performance"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "churn-prevention",
+      "page-cro",
+      "copywriting",
+      "marketing-psychology",
+      "ab-test-setup",
+      "revops",
+      "sales-enablement"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install pricing-strategy",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/pricing-strategy"
+  },
+  {
+    "slug": "product-marketing-context",
+    "title": "Product Marketing Context",
+    "description": "Create or update their product marketing context document.",
+    "category": "SEO & Strategy",
+    "tags": [
+      "product",
+      "marketing",
+      "context",
+      "workflow",
+      "step-2-gather-information",
+      "sections-to-capture"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install product-marketing-context",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/product-marketing-context"
+  },
+  {
+    "slug": "product-name",
+    "title": "Product Name",
+    "description": "Brainstorm 5 unique, memorable product names with rationale aligned to brand values and target audience.",
+    "category": "Content & Copy",
+    "tags": [
+      "product",
+      "name",
+      "when-to-use",
+      "prompt",
+      "tips-for-best-results"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "avatarUrl": "https://github.com/phuryn.png"
+    },
+    "relatedSlugs": [
+      "positioning-ideas",
+      "value-prop-statements",
+      "product-marketing-context"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install product-name",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/product-name"
+  },
+  {
+    "slug": "programmatic-seo",
+    "title": "Programmatic SEO",
+    "description": "Create SEO-driven pages at scale using templates and data.",
+    "category": "SEO & Strategy",
+    "tags": [
+      "programmatic",
+      "seo",
+      "initial-assessment",
+      "core-principles",
+      "1-unique-value-per-page",
+      "2-proprietary-data-wins"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "seo-audit",
+      "schema-markup",
+      "site-architecture",
+      "competitor-alternatives"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install programmatic-seo",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/programmatic-seo"
+  },
+  {
+    "slug": "referral-program",
+    "title": "Referral Program",
+    "description": "Create, optimize, or analyze a referral program, affiliate program, or word-of-mouth strategy.",
+    "category": "Growth & Retention",
+    "tags": [
+      "referral",
+      "program",
+      "before-starting",
+      "1-program-type",
+      "2-current-state",
+      "3-product-fit"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "launch-strategy",
+      "email-sequence",
+      "marketing-psychology",
+      "analytics-tracking"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install referral-program",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/referral-program"
+  },
+  {
+    "slug": "revops",
+    "title": "Revops",
+    "description": "When the user wants help with revenue operations, lead lifecycle management, or marketing-to-sales handoff processes.",
+    "category": "Sales GTM",
+    "tags": [
+      "revops",
+      "before-starting",
+      "core-principles",
+      "single-source-of-truth",
+      "define-before-automate",
+      "measure-every-handoff"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "cold-email",
+      "email-sequence",
+      "pricing-strategy",
+      "analytics-tracking",
+      "launch-strategy",
+      "sales-enablement"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install revops",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/revops"
+  },
+  {
+    "slug": "sales-enablement",
+    "title": "Sales Enablement",
+    "description": "Create sales collateral, pitch decks, one-pagers, objection handling docs, or demo scripts.",
+    "category": "Sales GTM",
+    "tags": [
+      "sales",
+      "enablement",
+      "before-starting",
+      "core-principles",
+      "sales-uses-what-sales-trusts",
+      "scannable-over-comprehensive"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "competitor-alternatives",
+      "copywriting",
+      "cold-email",
+      "revops",
+      "pricing-strategy",
+      "product-marketing-context"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install sales-enablement",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/sales-enablement"
+  },
+  {
+    "slug": "schema-markup",
+    "title": "Schema Markup",
+    "description": "Add, fix, or optimize schema markup and structured data on their site.",
+    "category": "SEO & Strategy",
+    "tags": [
+      "schema",
+      "markup",
+      "initial-assessment",
+      "core-principles",
+      "1-accuracy-first",
+      "2-use-json-ld"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "seo-audit",
+      "ai-seo",
+      "programmatic-seo",
+      "site-architecture"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install schema-markup",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/schema-markup"
+  },
+  {
+    "slug": "seo-audit",
+    "title": "SEO Audit",
+    "description": "Audit, review, or diagnose SEO issues on their site.",
+    "category": "SEO & Strategy",
+    "tags": [
+      "seo",
+      "audit",
+      "initial-assessment",
+      "audit-framework",
+      "priority-order",
+      "technical-seo-audit"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "ai-seo",
+      "programmatic-seo",
+      "site-architecture",
+      "schema-markup",
+      "page-cro",
+      "analytics-tracking"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install seo-audit",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/seo-audit"
+  },
+  {
+    "slug": "signup-flow-cro",
+    "title": "Signup Flow CRO",
+    "description": "Optimize signup, registration, account creation, or trial activation flows.",
+    "category": "CRO",
+    "tags": [
+      "signup",
+      "flow",
+      "cro",
+      "initial-assessment",
+      "core-principles",
+      "1-minimize-required-fields"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "onboarding-cro",
+      "form-cro",
+      "page-cro",
+      "ab-test-setup"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install signup-flow-cro",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/signup-flow-cro"
+  },
+  {
+    "slug": "site-architecture",
+    "title": "Site Architecture",
+    "description": "Plan, map, or restructure their website's page hierarchy, navigation, URL structure, or internal linking.",
+    "category": "SEO & Strategy",
+    "tags": [
+      "site",
+      "architecture",
+      "before-planning",
+      "1-business-context",
+      "2-current-state",
+      "3-site-type"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "content-strategy",
+      "programmatic-seo",
+      "seo-audit",
+      "page-cro",
+      "schema-markup",
+      "competitor-alternatives"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install site-architecture",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/site-architecture"
+  },
+  {
+    "slug": "social-content",
+    "title": "Social Content",
+    "description": "When the user wants help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram, TikTok, Facebook, or other platforms.",
+    "category": "Content & Copy",
+    "tags": [
+      "social",
+      "content",
+      "before-creating-content",
+      "1-goals",
+      "2-audience",
+      "3-brand-voice"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "avatarUrl": "https://github.com/coreyhaines31.png"
+    },
+    "relatedSlugs": [
+      "copywriting",
+      "launch-strategy",
+      "email-sequence",
+      "marketing-psychology"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install social-content",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/social-content"
+  },
+  {
+    "slug": "value-prop-statements",
+    "title": "Value Prop Statements",
+    "description": "Generate value proposition statements for marketing, sales, and onboarding from existing value propositions.",
+    "category": "Content & Copy",
+    "tags": [
+      "value",
+      "prop",
+      "statements",
+      "when-to-use",
+      "prompt",
+      "example-framework-canva"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "avatarUrl": "https://github.com/phuryn.png"
+    },
+    "relatedSlugs": [
+      "positioning-ideas",
+      "value-proposition",
+      "copywriting",
+      "product-marketing-context"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install value-prop-statements",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/value-prop-statements"
+  },
+  {
+    "slug": "value-proposition",
+    "title": "Value Proposition",
+    "description": "Design a detailed value proposition using a 6-part JTBD template — Who, Why, What before, How, What after, Alternatives.",
+    "category": "SEO & Strategy",
+    "tags": [
+      "value",
+      "proposition",
+      "metadata",
+      "instructions",
+      "input-requirements",
+      "value-proposition-template"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "avatarUrl": "https://github.com/phuryn.png"
+    },
+    "relatedSlugs": [
+      "value-prop-statements",
+      "positioning-ideas",
+      "ideal-customer-profile",
+      "product-marketing-context"
+    ],
+    "publishedAt": "2026-03-26",
+    "updatedAt": "2026-03-26",
+    "version": "1.0.0",
+    "installCommand": "npx skills install value-proposition",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/value-proposition"
+  }
+]
