@@ -8,6 +8,7 @@ author:
   name: "Corey Haines"
   url: "https://github.com/coreyhaines31"
 relatedSlugs: ["copywriting","launch-strategy","email-sequence","marketing-psychology"]
+i18nTriggers: ["社交媒体内容","社媒运营","LinkedIn帖子","SNS投稿","ソーシャルコンテンツ","소셜콘텐츠","LinkedIn게시물","contenido para redes sociales"]
 iconEmoji: "📱"
 iconBgColor: "bg-pink-100"
 tier: "community"

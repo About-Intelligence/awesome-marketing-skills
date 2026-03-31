@@ -8,6 +8,7 @@ author:
   name: "Corey Haines"
   url: "https://github.com/coreyhaines31"
 relatedSlugs: ["programmatic-seo","competitor-alternatives","email-sequence","free-tool-strategy","referral-program"]
+i18nTriggers: ["营销点子","SaaS推广方法","マーケティングアイデア","SaaS集客方法","마케팅아이디어","SaaS마케팅","ideas de marketing"]
 iconEmoji: "💡"
 iconBgColor: "bg-yellow-100"
 tier: "community"

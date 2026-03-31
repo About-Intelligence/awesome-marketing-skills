@@ -8,6 +8,7 @@ author:
   name: "Corey Haines"
   url: "https://github.com/coreyhaines31"
 relatedSlugs: ["programmatic-seo","copywriting","seo-audit","schema-markup","sales-enablement"]
+i18nTriggers: ["竞品对比页","替代方案页面","競合比較ページ","代替ツールページ","경쟁사비교페이지","대안페이지","páginas de alternativas"]
 iconEmoji: "⚔️"
 iconBgColor: "bg-fuchsia-100"
 tier: "community"

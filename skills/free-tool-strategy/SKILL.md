@@ -8,6 +8,7 @@ author:
   name: "Corey Haines"
   url: "https://github.com/coreyhaines31"
 relatedSlugs: ["lead-magnets","page-cro","seo-audit","analytics-tracking","email-sequence"]
+i18nTriggers: ["免费工具策略","工程化获客","無料ツール戦略","エンジニアリングマーケティング","무료도구전략","엔지니어링마케팅","estrategia de herramienta gratuita"]
 iconEmoji: "🔧"
 iconBgColor: "bg-lime-100"
 tier: "community"

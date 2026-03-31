@@ -8,6 +8,7 @@ author:
   name: "Corey Haines"
   url: "https://github.com/coreyhaines31"
 relatedSlugs: ["churn-prevention","page-cro","copywriting","marketing-psychology","ab-test-setup","revops","sales-enablement"]
+i18nTriggers: ["定价策略","价格体系设计","プライシング戦略","料金設計","가격전략","요금체계","estrategia de precios"]
 iconEmoji: "💰"
 iconBgColor: "bg-yellow-100"
 tier: "community"

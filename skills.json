@@ -28,6 +28,15 @@
       "analytics-tracking",
       "north-star-metric"
     ],
+    "i18nTriggers": [
+      "AB测试分析",
+      "A/B测试结果分析",
+      "ABテスト分析",
+      "テスト結果分析",
+      "AB테스트분석",
+      "실험결과분석",
+      "análisis de pruebas A/B"
+    ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
@@ -61,6 +70,15 @@
       "page-cro",
       "analytics-tracking",
       "copywriting"
+    ],
+    "i18nTriggers": [
+      "AB测试设计",
+      "A/B测试方案",
+      "ABテスト設計",
+      "ABテスト実装",
+      "AB테스트설계",
+      "AB테스트구현",
+      "diseño de pruebas A/B"
     ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
@@ -97,6 +115,15 @@
       "ab-test-setup",
       "marketing-psychology",
       "copy-editing"
+    ],
+    "i18nTriggers": [
+      "广告创意",
+      "广告文案生成",
+      "広告クリエイティブ",
+      "広告コピー作成",
+      "광고크리에이티브",
+      "광고카피",
+      "creatividad publicitaria"
     ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
@@ -135,6 +162,16 @@
       "programmatic-seo",
       "copywriting"
     ],
+    "i18nTriggers": [
+      "AI搜索优化",
+      "AI搜索引擎优化",
+      "LLMO",
+      "AI検索最適化",
+      "AIサーチ対策",
+      "AI검색최적화",
+      "AI검색엔진최적화",
+      "optimización para búsqueda IA"
+    ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
@@ -170,11 +207,68 @@
       "page-cro",
       "revops"
     ],
+    "i18nTriggers": [
+      "数据分析埋点",
+      "GA4设置",
+      "转化跟踪",
+      "アナリティクス設定",
+      "GA4設定",
+      "분석추적설정",
+      "GA4설정",
+      "configuración de analítica"
+    ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install analytics-tracking",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/analytics-tracking"
+  },
+  {
+    "slug": "backlink-profiler",
+    "title": "Backlink Profiler",
+    "description": "Analyze backlink profiles — referring domains, anchor text distribution, competitor gap analysis, and link-building opportunities.",
+    "category": "SEO & Strategy",
+    "tags": [
+      "seo",
+      "backlinks",
+      "referring-domains",
+      "anchor-text",
+      "link-building",
+      "gap-analysis",
+      "competitive-intelligence"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "soku.ai",
+      "url": "https://github.com/About-Intelligence",
+      "avatarUrl": "https://github.com/About-Intelligence.png"
+    },
+    "relatedSlugs": [
+      "seo-audit",
+      "content-strategy",
+      "competitor-alternatives",
+      "organic-keyword-spy"
+    ],
+    "i18nTriggers": [
+      "外链分析",
+      "反向链接分析",
+      "竞品外链",
+      "被リンク分析",
+      "バックリンク分析",
+      "백링크분석",
+      "링크프로필",
+      "análisis de backlinks",
+      "analyse de liens"
+    ],
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
+    "version": "1.0.0",
+    "installCommand": "npx skills install backlink-profiler",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/backlink-profiler"
   },
   {
     "slug": "beachhead-segment",
@@ -204,6 +298,15 @@
       "gtm-strategy",
       "positioning-ideas",
       "product-marketing-context"
+    ],
+    "i18nTriggers": [
+      "桥头堡市场",
+      "初始目标市场",
+      "ビーチヘッド市場",
+      "初期ターゲット",
+      "교두보시장",
+      "초기목표시장",
+      "segmento de mercado inicial"
     ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
@@ -242,6 +345,17 @@
       "analytics-tracking",
       "ab-test-setup"
     ],
+    "i18nTriggers": [
+      "降低流失率",
+      "用户留存",
+      "防止流失",
+      "チャーン防止",
+      "解約防止",
+      "이탈방지",
+      "해지방지",
+      "고객유지",
+      "prevención de abandono"
+    ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
@@ -276,6 +390,16 @@
       "churn-prevention",
       "north-star-metric",
       "analytics-tracking"
+    ],
+    "i18nTriggers": [
+      "同期群分析",
+      "用户群组分析",
+      "留存分析",
+      "コホート分析",
+      "リテンション分析",
+      "코호트분석",
+      "리텐션분석",
+      "análisis de cohortes"
     ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
@@ -313,6 +437,16 @@
       "product-marketing-context",
       "revops"
     ],
+    "i18nTriggers": [
+      "开发信",
+      "冷邮件",
+      "B2B开发信",
+      "コールドメール",
+      "営業メール",
+      "콜드이메일",
+      "영업이메일",
+      "correo frío B2B"
+    ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
@@ -347,6 +481,15 @@
       "sales-enablement",
       "positioning-ideas",
       "gtm-strategy"
+    ],
+    "i18nTriggers": [
+      "竞品对战卡",
+      "竞争分析卡片",
+      "バトルカード",
+      "競合分析カード",
+      "배틀카드",
+      "경쟁분석카드",
+      "tarjeta de batalla competitiva"
     ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
@@ -383,6 +526,15 @@
       "seo-audit",
       "schema-markup",
       "sales-enablement"
+    ],
+    "i18nTriggers": [
+      "竞品对比页",
+      "替代方案页面",
+      "競合比較ページ",
+      "代替ツールページ",
+      "경쟁사비교페이지",
+      "대안페이지",
+      "páginas de alternativas"
     ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
@@ -422,6 +574,15 @@
       "email-sequence",
       "social-content"
     ],
+    "i18nTriggers": [
+      "内容策略",
+      "内容规划",
+      "コンテンツ戦略",
+      "コンテンツ企画",
+      "콘텐츠전략",
+      "콘텐츠기획",
+      "estrategia de contenido"
+    ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
@@ -456,6 +617,15 @@
       "page-cro",
       "marketing-psychology",
       "ab-test-setup"
+    ],
+    "i18nTriggers": [
+      "文案修改",
+      "文案润色",
+      "コピー編集",
+      "文章校正",
+      "카피편집",
+      "카피수정",
+      "edición de copy"
     ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
@@ -492,6 +662,16 @@
       "email-sequence",
       "popup-cro",
       "ab-test-setup"
+    ],
+    "i18nTriggers": [
+      "文案写作",
+      "营销文案",
+      "转化文案",
+      "コピーライティング",
+      "セールスコピー",
+      "카피라이팅",
+      "마케팅카피",
+      "redacción publicitaria"
     ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
@@ -531,6 +711,16 @@
       "popup-cro",
       "revops"
     ],
+    "i18nTriggers": [
+      "邮件序列",
+      "邮件营销自动化",
+      "EDM序列",
+      "メールシーケンス",
+      "ステップメール",
+      "이메일시퀀스",
+      "드립캠페인",
+      "secuencia de emails"
+    ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
@@ -565,6 +755,15 @@
       "popup-cro",
       "page-cro",
       "ab-test-setup"
+    ],
+    "i18nTriggers": [
+      "表单优化",
+      "表单转化率",
+      "フォーム最適化",
+      "フォームCRO",
+      "폼최적화",
+      "폼전환율",
+      "optimización de formularios"
     ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
@@ -602,11 +801,68 @@
       "analytics-tracking",
       "email-sequence"
     ],
+    "i18nTriggers": [
+      "免费工具策略",
+      "工程化获客",
+      "無料ツール戦略",
+      "エンジニアリングマーケティング",
+      "무료도구전략",
+      "엔지니어링마케팅",
+      "estrategia de herramienta gratuita"
+    ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install free-tool-strategy",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/free-tool-strategy"
+  },
+  {
+    "slug": "geo-visibility-audit",
+    "title": "GEO Visibility Audit",
+    "description": "Audit your brand's visibility across AI search platforms — LLM citations, Google AI Overviews, and competitor AI presence benchmarking.",
+    "category": "SEO & Strategy",
+    "tags": [
+      "geo",
+      "ai-search",
+      "llm-citations",
+      "ai-overview",
+      "ai-visibility",
+      "competitive-benchmark",
+      "generative-engine-optimization"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "soku.ai",
+      "url": "https://github.com/About-Intelligence",
+      "avatarUrl": "https://github.com/About-Intelligence.png"
+    },
+    "relatedSlugs": [
+      "ai-seo",
+      "seo-audit",
+      "content-strategy",
+      "search-content-brief",
+      "competitor-alternatives",
+      "schema-markup"
+    ],
+    "i18nTriggers": [
+      "AI搜索可见性",
+      "AI搜索优化审计",
+      "GEO审计",
+      "AI検索可視性",
+      "AI検索最適化",
+      "AI검색가시성",
+      "AI검색최적화",
+      "auditoría de visibilidad en IA"
+    ],
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
+    "version": "1.0.0",
+    "installCommand": "npx skills install geo-visibility-audit",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/geo-visibility-audit"
   },
   {
     "slug": "growth-loops",
@@ -636,6 +892,15 @@
       "gtm-motions",
       "north-star-metric",
       "free-tool-strategy"
+    ],
+    "i18nTriggers": [
+      "增长飞轮",
+      "增长循环",
+      "グロースループ",
+      "成長の飛輪",
+      "그로스루프",
+      "성장플라이휠",
+      "bucles de crecimiento"
     ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
@@ -671,6 +936,15 @@
       "ideal-customer-profile",
       "pricing-strategy",
       "growth-loops"
+    ],
+    "i18nTriggers": [
+      "GTM策略",
+      "市场进入路径",
+      "GTMモーション",
+      "GTM戦略",
+      "GTM전략",
+      "시장진입전략",
+      "movimientos de GTM"
     ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
@@ -708,6 +982,15 @@
       "beachhead-segment",
       "positioning-ideas"
     ],
+    "i18nTriggers": [
+      "上市策略",
+      "市场推广策略",
+      "GTM戦略",
+      "市場投入戦略",
+      "GTM전략",
+      "시장출시전략",
+      "estrategia de lanzamiento al mercado"
+    ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
@@ -743,11 +1026,68 @@
       "gtm-strategy",
       "positioning-ideas"
     ],
+    "i18nTriggers": [
+      "理想客户画像",
+      "ICP分析",
+      "目标用户画像",
+      "理想顧客プロファイル",
+      "ICP分析",
+      "이상적고객프로필",
+      "ICP분석",
+      "perfil de cliente ideal"
+    ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install ideal-customer-profile",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/ideal-customer-profile"
+  },
+  {
+    "slug": "keyword-discovery",
+    "title": "Keyword Discovery",
+    "description": "Discover new keyword opportunities from seed topics — expand, cluster by topic, and score by ROI potential.",
+    "category": "SEO & Strategy",
+    "tags": [
+      "seo",
+      "keyword-research",
+      "topic-clusters",
+      "roi-scoring",
+      "content-planning",
+      "search-intent"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "soku.ai",
+      "url": "https://github.com/About-Intelligence",
+      "avatarUrl": "https://github.com/About-Intelligence.png"
+    },
+    "relatedSlugs": [
+      "content-strategy",
+      "seo-audit",
+      "organic-keyword-spy",
+      "programmatic-seo",
+      "ai-seo"
+    ],
+    "i18nTriggers": [
+      "关键词挖掘",
+      "关键字研究",
+      "SEO选词",
+      "キーワード調査",
+      "キーワードリサーチ",
+      "키워드리서치",
+      "키워드발굴",
+      "investigación de palabras clave",
+      "recherche de mots-clés"
+    ],
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
+    "version": "1.0.0",
+    "installCommand": "npx skills install keyword-discovery",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/keyword-discovery"
   },
   {
     "slug": "launch-strategy",
@@ -779,6 +1119,16 @@
       "marketing-psychology",
       "programmatic-seo",
       "sales-enablement"
+    ],
+    "i18nTriggers": [
+      "产品发布策略",
+      "上线策略",
+      "Product Hunt发布",
+      "プロダクトローンチ",
+      "製品発売戦略",
+      "제품런칭전략",
+      "출시전략",
+      "estrategia de lanzamiento"
     ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
@@ -821,6 +1171,15 @@
       "paid-ads",
       "social-content"
     ],
+    "i18nTriggers": [
+      "引流磁铁",
+      "获客资料",
+      "リードマグネット",
+      "見込み客獲得",
+      "리드마그넷",
+      "리드자석",
+      "imán de leads"
+    ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
@@ -857,6 +1216,15 @@
       "free-tool-strategy",
       "referral-program"
     ],
+    "i18nTriggers": [
+      "营销点子",
+      "SaaS推广方法",
+      "マーケティングアイデア",
+      "SaaS集客方法",
+      "마케팅아이디어",
+      "SaaS마케팅",
+      "ideas de marketing"
+    ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
@@ -891,6 +1259,15 @@
       "copywriting",
       "popup-cro",
       "ab-test-setup"
+    ],
+    "i18nTriggers": [
+      "营销心理学",
+      "消费者心理",
+      "マーケティング心理学",
+      "購買心理",
+      "마케팅심리학",
+      "소비자심리",
+      "psicología del marketing"
     ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
@@ -927,6 +1304,15 @@
       "cohort-analysis",
       "growth-loops"
     ],
+    "i18nTriggers": [
+      "北极星指标",
+      "核心指标",
+      "ノーススターメトリック",
+      "北極星指標",
+      "노스스타메트릭",
+      "핵심지표",
+      "métrica estrella del norte"
+    ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
@@ -962,11 +1348,65 @@
       "paywall-upgrade-cro",
       "ab-test-setup"
     ],
+    "i18nTriggers": [
+      "用户引导优化",
+      "激活率优化",
+      "オンボーディング最適化",
+      "ユーザー活性化",
+      "온보딩최적화",
+      "활성화율최적화",
+      "optimización de onboarding"
+    ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install onboarding-cro",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/onboarding-cro"
+  },
+  {
+    "slug": "organic-keyword-spy",
+    "title": "Organic Keyword Spy",
+    "description": "Spy on competitor organic keywords — discover what they rank for, find keyword gaps, and uncover untapped opportunities.",
+    "category": "SEO & Strategy",
+    "tags": [
+      "seo",
+      "competitor-analysis",
+      "organic-keywords",
+      "keyword-gap",
+      "competitive-intelligence"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "soku.ai",
+      "url": "https://github.com/About-Intelligence",
+      "avatarUrl": "https://github.com/About-Intelligence.png"
+    },
+    "relatedSlugs": [
+      "keyword-discovery",
+      "paid-keyword-spy",
+      "competitor-alternatives",
+      "seo-audit",
+      "content-strategy"
+    ],
+    "i18nTriggers": [
+      "竞品关键词分析",
+      "竞争对手SEO分析",
+      "自然搜索竞品",
+      "競合キーワード分析",
+      "オーガニック検索分析",
+      "경쟁사키워드분석",
+      "자연검색경쟁분석",
+      "análisis de palabras clave de competidores"
+    ],
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
+    "version": "1.0.0",
+    "installCommand": "npx skills install organic-keyword-spy",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/organic-keyword-spy"
   },
   {
     "slug": "page-cro",
@@ -997,6 +1437,16 @@
       "popup-cro",
       "copywriting",
       "ab-test-setup"
+    ],
+    "i18nTriggers": [
+      "页面转化优化",
+      "落地页优化",
+      "CRO",
+      "ページCRO",
+      "LP最適化",
+      "페이지전환율최적화",
+      "랜딩페이지최적화",
+      "optimización de conversión de página"
     ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
@@ -1034,11 +1484,69 @@
       "ab-test-setup",
       "page-cro"
     ],
+    "i18nTriggers": [
+      "付费广告",
+      "SEM投放",
+      "Google广告",
+      "リスティング広告",
+      "有料広告運用",
+      "유료광고",
+      "구글광고",
+      "SEM",
+      "publicidad pagada"
+    ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install paid-ads",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/paid-ads"
+  },
+  {
+    "slug": "paid-keyword-spy",
+    "title": "Paid Keyword Spy",
+    "description": "Spy on competitor paid keyword campaigns — discover their bidding keywords, ad copy, estimated spend, and find paid keyword gaps.",
+    "category": "Paid & Measurement",
+    "tags": [
+      "ppc",
+      "competitor-analysis",
+      "paid-search",
+      "google-ads",
+      "ad-copy",
+      "keyword-gap",
+      "competitive-intelligence"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "soku.ai",
+      "url": "https://github.com/About-Intelligence",
+      "avatarUrl": "https://github.com/About-Intelligence.png"
+    },
+    "relatedSlugs": [
+      "organic-keyword-spy",
+      "paid-ads",
+      "ad-creative",
+      "competitor-alternatives",
+      "analytics-tracking"
+    ],
+    "i18nTriggers": [
+      "竞品广告分析",
+      "竞争对手PPC分析",
+      "付费搜索竞品",
+      "競合広告分析",
+      "リスティング広告分析",
+      "경쟁사광고분석",
+      "유료검색경쟁분석",
+      "análisis de anuncios de competidores"
+    ],
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
+    "version": "1.0.0",
+    "installCommand": "npx skills install paid-keyword-spy",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/paid-keyword-spy"
   },
   {
     "slug": "paywall-upgrade-cro",
@@ -1068,6 +1576,15 @@
       "page-cro",
       "onboarding-cro",
       "ab-test-setup"
+    ],
+    "i18nTriggers": [
+      "付费墙优化",
+      "升级弹窗优化",
+      "ペイウォール最適化",
+      "アップグレード画面",
+      "페이월최적화",
+      "업그레이드화면",
+      "optimización de paywall"
     ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
@@ -1105,6 +1622,15 @@
       "email-sequence",
       "ab-test-setup"
     ],
+    "i18nTriggers": [
+      "弹窗优化",
+      "弹出窗口转化",
+      "ポップアップ最適化",
+      "モーダル最適化",
+      "팝업최적화",
+      "모달최적화",
+      "optimización de popups"
+    ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
@@ -1139,6 +1665,15 @@
       "product-marketing-context",
       "competitive-battlecard",
       "copywriting"
+    ],
+    "i18nTriggers": [
+      "产品定位",
+      "品牌定位",
+      "ポジショニング",
+      "プロダクト差別化",
+      "포지셔닝",
+      "제품차별화",
+      "posicionamiento de producto"
     ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
@@ -1178,6 +1713,15 @@
       "revops",
       "sales-enablement"
     ],
+    "i18nTriggers": [
+      "定价策略",
+      "价格体系设计",
+      "プライシング戦略",
+      "料金設計",
+      "가격전략",
+      "요금체계",
+      "estrategia de precios"
+    ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
@@ -1208,6 +1752,15 @@
       "avatarUrl": "https://github.com/coreyhaines31.png"
     },
     "relatedSlugs": [],
+    "i18nTriggers": [
+      "产品营销背景",
+      "产品定位文档",
+      "プロダクトマーケティング",
+      "製品マーケティング",
+      "제품마케팅컨텍스트",
+      "제품포지셔닝",
+      "contexto de marketing de producto"
+    ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
@@ -1240,6 +1793,15 @@
       "positioning-ideas",
       "value-prop-statements",
       "product-marketing-context"
+    ],
+    "i18nTriggers": [
+      "产品命名",
+      "品牌取名",
+      "プロダクト命名",
+      "ネーミング",
+      "제품이름짓기",
+      "브랜드네이밍",
+      "nombre de producto"
     ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
@@ -1276,6 +1838,15 @@
       "site-architecture",
       "competitor-alternatives"
     ],
+    "i18nTriggers": [
+      "程序化SEO",
+      "批量页面生成",
+      "プログラマティックSEO",
+      "大規模SEOページ",
+      "프로그래매틱SEO",
+      "대량페이지생성",
+      "SEO programático"
+    ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
@@ -1310,6 +1881,16 @@
       "email-sequence",
       "marketing-psychology",
       "analytics-tracking"
+    ],
+    "i18nTriggers": [
+      "推荐计划",
+      "裂变营销",
+      "老带新",
+      "リファラルプログラム",
+      "紹介プログラム",
+      "추천프로그램",
+      "레퍼럴프로그램",
+      "programa de referidos"
     ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
@@ -1348,6 +1929,16 @@
       "launch-strategy",
       "sales-enablement"
     ],
+    "i18nTriggers": [
+      "收入运营",
+      "RevOps",
+      "线索管理",
+      "レベニューオペレーション",
+      "リード管理",
+      "레브옵스",
+      "리드관리",
+      "operaciones de ingresos"
+    ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
@@ -1385,6 +1976,15 @@
       "pricing-strategy",
       "product-marketing-context"
     ],
+    "i18nTriggers": [
+      "销售赋能",
+      "销售材料",
+      "ピッチデック",
+      "営業資料作成",
+      "세일즈인에이블먼트",
+      "영업자료",
+      "habilitación de ventas"
+    ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
@@ -1420,11 +2020,68 @@
       "programmatic-seo",
       "site-architecture"
     ],
+    "i18nTriggers": [
+      "结构化数据",
+      "Schema标记",
+      "スキーママークアップ",
+      "構造化データ",
+      "스키마마크업",
+      "구조화데이터",
+      "marcado de esquema"
+    ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install schema-markup",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/schema-markup"
+  },
+  {
+    "slug": "search-content-brief",
+    "title": "Search Content Brief",
+    "description": "Generate a dual-channel content brief optimized for both SEO rankings and AI search (GEO) citations.",
+    "category": "Content & Copy",
+    "tags": [
+      "content-brief",
+      "seo",
+      "geo",
+      "ai-search",
+      "serp-analysis",
+      "content-planning",
+      "e-e-a-t"
+    ],
+    "compatibleModels": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "author": {
+      "name": "soku.ai",
+      "url": "https://github.com/About-Intelligence",
+      "avatarUrl": "https://github.com/About-Intelligence.png"
+    },
+    "relatedSlugs": [
+      "content-strategy",
+      "ai-seo",
+      "seo-audit",
+      "keyword-discovery",
+      "copywriting",
+      "schema-markup"
+    ],
+    "i18nTriggers": [
+      "内容简报",
+      "SEO内容规划",
+      "搜索内容策划",
+      "コンテンツブリーフ",
+      "SEO記事企画",
+      "콘텐츠브리프",
+      "SEO콘텐츠기획",
+      "brief de contenido SEO"
+    ],
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
+    "version": "1.0.0",
+    "installCommand": "npx skills install search-content-brief",
+    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/search-content-brief"
   },
   {
     "slug": "seo-audit",
@@ -1456,6 +2113,16 @@
       "schema-markup",
       "page-cro",
       "analytics-tracking"
+    ],
+    "i18nTriggers": [
+      "SEO审计",
+      "SEO诊断",
+      "网站SEO检查",
+      "SEO監査",
+      "SEO診断",
+      "SEO감사",
+      "SEO진단",
+      "auditoría SEO"
     ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
@@ -1491,6 +2158,15 @@
       "form-cro",
       "page-cro",
       "ab-test-setup"
+    ],
+    "i18nTriggers": [
+      "注册流程优化",
+      "注册转化率",
+      "サインアップ最適化",
+      "登録フロー改善",
+      "가입흐름최적화",
+      "회원가입전환율",
+      "optimización de registro"
     ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
@@ -1529,6 +2205,16 @@
       "schema-markup",
       "competitor-alternatives"
     ],
+    "i18nTriggers": [
+      "网站架构",
+      "站点结构",
+      "URL结构",
+      "サイト設計",
+      "サイトアーキテクチャ",
+      "사이트구조",
+      "사이트설계",
+      "arquitectura web"
+    ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
@@ -1563,6 +2249,16 @@
       "launch-strategy",
       "email-sequence",
       "marketing-psychology"
+    ],
+    "i18nTriggers": [
+      "社交媒体内容",
+      "社媒运营",
+      "LinkedIn帖子",
+      "SNS投稿",
+      "ソーシャルコンテンツ",
+      "소셜콘텐츠",
+      "LinkedIn게시물",
+      "contenido para redes sociales"
     ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
@@ -1599,6 +2295,15 @@
       "copywriting",
       "product-marketing-context"
     ],
+    "i18nTriggers": [
+      "价值主张文案",
+      "价值陈述",
+      "バリュープロポジション文",
+      "価値提案文",
+      "가치제안문구",
+      "밸류프로포지션",
+      "declaraciones de propuesta de valor"
+    ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
@@ -1633,6 +2338,15 @@
       "positioning-ideas",
       "ideal-customer-profile",
       "product-marketing-context"
+    ],
+    "i18nTriggers": [
+      "价值主张设计",
+      "JTBD价值主张",
+      "バリュープロポジション設計",
+      "価値提案設計",
+      "가치제안설계",
+      "밸류프로포지션설계",
+      "diseño de propuesta de valor"
     ],
     "publishedAt": "2026-03-26",
     "updatedAt": "2026-03-26",

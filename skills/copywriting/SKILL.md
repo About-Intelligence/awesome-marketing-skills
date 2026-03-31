@@ -8,6 +8,7 @@ author:
   name: "Corey Haines"
   url: "https://github.com/coreyhaines31"
 relatedSlugs: ["copy-editing","page-cro","email-sequence","popup-cro","ab-test-setup"]
+i18nTriggers: ["文案写作","营销文案","转化文案","コピーライティング","セールスコピー","카피라이팅","마케팅카피","redacción publicitaria"]
 iconEmoji: "✍️"
 iconBgColor: "bg-amber-100"
 tier: "community"

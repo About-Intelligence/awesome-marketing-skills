@@ -8,6 +8,7 @@ author:
   name: "Corey Haines"
   url: "https://github.com/coreyhaines31"
 relatedSlugs: ["churn-prevention","page-cro","onboarding-cro","ab-test-setup"]
+i18nTriggers: ["付费墙优化","升级弹窗优化","ペイウォール最適化","アップグレード画面","페이월최적화","업그레이드화면","optimización de paywall"]
 iconEmoji: "💳"
 iconBgColor: "bg-green-100"
 tier: "community"

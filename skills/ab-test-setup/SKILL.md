@@ -8,6 +8,7 @@ author:
   name: "Corey Haines"
   url: "https://github.com/coreyhaines31"
 relatedSlugs: ["page-cro","analytics-tracking","copywriting"]
+i18nTriggers: ["AB测试设计","A/B测试方案","ABテスト設計","ABテスト実装","AB테스트설계","AB테스트구현","diseño de pruebas A/B"]
 iconEmoji: "🧪"
 iconBgColor: "bg-teal-100"
 tier: "community"

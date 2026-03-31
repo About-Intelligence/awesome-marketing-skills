@@ -8,6 +8,7 @@ author:
   name: "Corey Haines"
   url: "https://github.com/coreyhaines31"
 relatedSlugs: ["cold-email","email-sequence","pricing-strategy","analytics-tracking","launch-strategy","sales-enablement"]
+i18nTriggers: ["收入运营","RevOps","线索管理","レベニューオペレーション","リード管理","레브옵스","리드관리","operaciones de ingresos"]
 iconEmoji: "🔗"
 iconBgColor: "bg-fuchsia-100"
 tier: "community"

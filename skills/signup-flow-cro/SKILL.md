@@ -8,6 +8,7 @@ author:
   name: "Corey Haines"
   url: "https://github.com/coreyhaines31"
 relatedSlugs: ["onboarding-cro","form-cro","page-cro","ab-test-setup"]
+i18nTriggers: ["注册流程优化","注册转化率","サインアップ最適化","登録フロー改善","가입흐름최적화","회원가입전환율","optimización de registro"]
 iconEmoji: "📝"
 iconBgColor: "bg-green-100"
 tier: "community"

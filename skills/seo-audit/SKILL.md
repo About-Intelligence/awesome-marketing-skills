@@ -8,6 +8,7 @@ author:
   name: "Corey Haines"
   url: "https://github.com/coreyhaines31"
 relatedSlugs: ["ai-seo","programmatic-seo","site-architecture","schema-markup","page-cro","analytics-tracking"]
+i18nTriggers: ["SEO审计","SEO诊断","网站SEO检查","SEO監査","SEO診断","SEO감사","SEO진단","auditoría SEO"]
 iconEmoji: "🔍"
 iconBgColor: "bg-blue-100"
 tier: "community"

@@ -125,6 +125,7 @@ relatedSlugs: ["related-skill-1", "related-skill-2"]
 | Field | Type | Description |
 |-------|------|-------------|
 | `author.url` | string | Your GitHub profile or website URL |
+| `i18nTriggers` | string[] | Multi-language search terms for AI discoverability (e.g., `["SEO文章写作", "SEOライティング", "SEO글쓰기"]`). Used on soku.ai for meta tags and structured data — not shown in the visible description. |
 
 ### Fields You Should NOT Add
 
@@ -244,6 +245,7 @@ author:
   url: "https://github.com/janedoe"
   avatarUrl: "https://github.com/janedoe.png"       # CI auto-filled
 relatedSlugs: ["landing-page-cro", "content-strategy"]
+i18nTriggers: ["文案写作", "コピーライティング", "카피라이팅", "redacción publicitaria"]  # Optional
 
 # CI auto-generated
 publishedAt: "2026-03-10"

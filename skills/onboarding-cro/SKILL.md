@@ -8,6 +8,7 @@ author:
   name: "Corey Haines"
   url: "https://github.com/coreyhaines31"
 relatedSlugs: ["signup-flow-cro","email-sequence","paywall-upgrade-cro","ab-test-setup"]
+i18nTriggers: ["用户引导优化","激活率优化","オンボーディング最適化","ユーザー活性化","온보딩최적화","활성화율최적화","optimización de onboarding"]
 iconEmoji: "🚀"
 iconBgColor: "bg-green-100"
 tier: "community"

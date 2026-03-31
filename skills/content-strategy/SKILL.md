@@ -8,6 +8,7 @@ author:
   name: "Corey Haines"
   url: "https://github.com/coreyhaines31"
 relatedSlugs: ["copywriting","seo-audit","ai-seo","programmatic-seo","site-architecture","email-sequence","social-content"]
+i18nTriggers: ["内容策略","内容规划","コンテンツ戦略","コンテンツ企画","콘텐츠전략","콘텐츠기획","estrategia de contenido"]
 iconEmoji: "📋"
 iconBgColor: "bg-emerald-100"
 tier: "community"

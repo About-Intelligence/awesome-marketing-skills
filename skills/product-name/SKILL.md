@@ -8,6 +8,7 @@ author:
   name: "Pawel Huryn"
   url: "https://github.com/phuryn"
 relatedSlugs: ["positioning-ideas","value-prop-statements","product-marketing-context"]
+i18nTriggers: ["产品命名","品牌取名","プロダクト命名","ネーミング","제품이름짓기","브랜드네이밍","nombre de producto"]
 iconEmoji: "🏷️"
 iconBgColor: "bg-amber-100"
 tier: "community"

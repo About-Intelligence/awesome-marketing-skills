@@ -8,6 +8,7 @@ author:
   name: "Corey Haines"
   url: "https://github.com/coreyhaines31"
 relatedSlugs: ["launch-strategy","email-sequence","marketing-psychology","analytics-tracking"]
+i18nTriggers: ["推荐计划","裂变营销","老带新","リファラルプログラム","紹介プログラム","추천프로그램","레퍼럴프로그램","programa de referidos"]
 iconEmoji: "🤝"
 iconBgColor: "bg-lime-100"
 tier: "community"

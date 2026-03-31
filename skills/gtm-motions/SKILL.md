@@ -8,6 +8,7 @@ author:
   name: "Pawel Huryn"
   url: "https://github.com/phuryn"
 relatedSlugs: ["gtm-strategy","ideal-customer-profile","pricing-strategy","growth-loops"]
+i18nTriggers: ["GTM策略","市场进入路径","GTMモーション","GTM戦略","GTM전략","시장진입전략","movimientos de GTM"]
 iconEmoji: "🎬"
 iconBgColor: "bg-fuchsia-100"
 tier: "community"

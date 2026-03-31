@@ -8,6 +8,7 @@ author:
   name: "Corey Haines"
   url: "https://github.com/coreyhaines31"
 relatedSlugs: ["seo-audit","ai-seo","programmatic-seo","site-architecture"]
+i18nTriggers: ["结构化数据","Schema标记","スキーママークアップ","構造化データ","스키마마크업","구조화데이터","marcado de esquema"]
 iconEmoji: "🏷️"
 iconBgColor: "bg-blue-100"
 tier: "community"

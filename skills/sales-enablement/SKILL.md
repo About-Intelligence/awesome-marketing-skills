@@ -8,6 +8,7 @@ author:
   name: "Corey Haines"
   url: "https://github.com/coreyhaines31"
 relatedSlugs: ["competitor-alternatives","copywriting","cold-email","revops","pricing-strategy","product-marketing-context"]
+i18nTriggers: ["销售赋能","销售材料","ピッチデック","営業資料作成","세일즈인에이블먼트","영업자료","habilitación de ventas"]
 iconEmoji: "🎯"
 iconBgColor: "bg-fuchsia-100"
 tier: "community"

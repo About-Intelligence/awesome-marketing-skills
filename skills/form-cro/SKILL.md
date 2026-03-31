@@ -8,6 +8,7 @@ author:
   name: "Corey Haines"
   url: "https://github.com/coreyhaines31"
 relatedSlugs: ["signup-flow-cro","popup-cro","page-cro","ab-test-setup"]
+i18nTriggers: ["表单优化","表单转化率","フォーム最適化","フォームCRO","폼최적화","폼전환율","optimización de formularios"]
 iconEmoji: "📄"
 iconBgColor: "bg-green-100"
 tier: "community"

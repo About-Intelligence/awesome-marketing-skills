@@ -8,6 +8,7 @@ author:
   name: "soku.ai"
   url: "https://github.com/About-Intelligence"
 relatedSlugs: ["content-strategy","ai-seo","seo-audit","keyword-discovery","copywriting","schema-markup"]
+i18nTriggers: ["内容简报","SEO内容规划","搜索内容策划","コンテンツブリーフ","SEO記事企画","콘텐츠브리프","SEO콘텐츠기획","brief de contenido SEO"]
 iconEmoji: "📝"
 iconBgColor: "bg-cyan-100"
 tier: "community"

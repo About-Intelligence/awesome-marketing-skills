@@ -8,6 +8,8 @@ author:
   name: "Your Name"
   url: ""                 # Optional: your GitHub profile or website URL
 relatedSlugs: []          # e.g. ["seo-audit", "content-strategy"]
+i18nTriggers: []          # Optional: multi-language search terms for discoverability
+                          # e.g. ["关键词研究", "キーワード調査", "키워드리서치", "investigación de palabras clave"]
 ---
 
 # Your Skill Name

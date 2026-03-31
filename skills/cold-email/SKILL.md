@@ -8,6 +8,7 @@ author:
   name: "Corey Haines"
   url: "https://github.com/coreyhaines31"
 relatedSlugs: ["copywriting","email-sequence","social-content","product-marketing-context","revops"]
+i18nTriggers: ["开发信","冷邮件","B2B开发信","コールドメール","営業メール","콜드이메일","영업이메일","correo frío B2B"]
 iconEmoji: "📨"
 iconBgColor: "bg-fuchsia-100"
 tier: "community"

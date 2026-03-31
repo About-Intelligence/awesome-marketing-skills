@@ -8,6 +8,7 @@ author:
   name: "Corey Haines"
   url: "https://github.com/coreyhaines31"
 relatedSlugs: ["ad-creative","copywriting","analytics-tracking","ab-test-setup","page-cro"]
+i18nTriggers: ["付费广告","SEM投放","Google广告","リスティング広告","有料広告運用","유료광고","구글광고","SEM","publicidad pagada"]
 iconEmoji: "📣"
 iconBgColor: "bg-red-100"
 tier: "community"

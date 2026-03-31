@@ -8,6 +8,7 @@ author:
   name: "Corey Haines"
   url: "https://github.com/coreyhaines31"
 relatedSlugs: ["email-sequence","paywall-upgrade-cro","pricing-strategy","onboarding-cro","analytics-tracking","ab-test-setup"]
+i18nTriggers: ["降低流失率","用户留存","防止流失","チャーン防止","解約防止","이탈방지","해지방지","고객유지","prevención de abandono"]
 iconEmoji: "🛡️"
 iconBgColor: "bg-lime-100"
 tier: "community"

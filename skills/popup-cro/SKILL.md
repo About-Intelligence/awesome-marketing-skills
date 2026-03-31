@@ -8,6 +8,7 @@ author:
   name: "Corey Haines"
   url: "https://github.com/coreyhaines31"
 relatedSlugs: ["lead-magnets","form-cro","page-cro","email-sequence","ab-test-setup"]
+i18nTriggers: ["弹窗优化","弹出窗口转化","ポップアップ最適化","モーダル最適化","팝업최적화","모달최적화","optimización de popups"]
 iconEmoji: "🪟"
 iconBgColor: "bg-green-100"
 tier: "community"

@@ -8,6 +8,7 @@ author:
   name: "Corey Haines"
   url: "https://github.com/coreyhaines31"
 relatedSlugs: ["seo-audit","schema-markup","site-architecture","competitor-alternatives"]
+i18nTriggers: ["程序化SEO","批量页面生成","プログラマティックSEO","大規模SEOページ","프로그래매틱SEO","대량페이지생성","SEO programático"]
 iconEmoji: "⚙️"
 iconBgColor: "bg-blue-100"
 tier: "community"

@@ -20,6 +20,7 @@ interface SkillIndex {
     avatarUrl?: string;
   };
   relatedSlugs: string[];
+  i18nTriggers?: string[];
   // System-generated fields
   publishedAt: string;
   updatedAt: string;
@@ -80,6 +81,7 @@ function buildIndex(): SkillIndex[] {
         avatarUrl: data.author?.avatarUrl || getAuthorAvatar(data.author?.url),
       },
       relatedSlugs: data.relatedSlugs || [],
+      ...(data.i18nTriggers?.length ? { i18nTriggers: data.i18nTriggers } : {}),
       publishedAt: data.publishedAt || getGitDate(skillFile, "--diff-filter=A"),
       updatedAt: data.updatedAt || getGitDate(skillFile, ""),
       version: data.version || "1.0.0",

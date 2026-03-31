@@ -8,6 +8,7 @@ author:
   name: "soku.ai"
   url: "https://github.com/About-Intelligence"
 relatedSlugs: ["keyword-discovery","paid-keyword-spy","competitor-alternatives","seo-audit","content-strategy"]
+i18nTriggers: ["竞品关键词分析","竞争对手SEO分析","自然搜索竞品","競合キーワード分析","オーガニック検索分析","경쟁사키워드분석","자연검색경쟁분석","análisis de palabras clave de competidores"]
 iconEmoji: "🕵️"
 iconBgColor: "bg-green-100"
 tier: "community"

@@ -8,6 +8,7 @@ author:
   name: "Corey Haines"
   url: "https://github.com/coreyhaines31"
 relatedSlugs: ["ab-test-setup","seo-audit","page-cro","revops"]
+i18nTriggers: ["数据分析埋点","GA4设置","转化跟踪","アナリティクス設定","GA4設定","분석추적설정","GA4설정","configuración de analítica"]
 iconEmoji: "📉"
 iconBgColor: "bg-sky-100"
 tier: "community"
