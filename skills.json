@@ -37,8 +37,8 @@
       "실험결과분석",
       "análisis de pruebas A/B"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install ab-test-analysis",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/ab-test-analysis"
@@ -80,8 +80,8 @@
       "AB테스트구현",
       "diseño de pruebas A/B"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install ab-test-setup",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/ab-test-setup"
@@ -125,8 +125,8 @@
       "광고카피",
       "creatividad publicitaria"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install ad-creative",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/ad-creative"
@@ -172,8 +172,8 @@
       "AI검색엔진최적화",
       "optimización para búsqueda IA"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install ai-seo",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/ai-seo"
@@ -217,8 +217,8 @@
       "GA4설정",
       "configuración de analítica"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install analytics-tracking",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/analytics-tracking"
@@ -308,8 +308,8 @@
       "초기목표시장",
       "segmento de mercado inicial"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install beachhead-segment",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/beachhead-segment"
@@ -356,8 +356,8 @@
       "고객유지",
       "prevención de abandono"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install churn-prevention",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/churn-prevention"
@@ -401,8 +401,8 @@
       "리텐션분석",
       "análisis de cohortes"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install cohort-analysis",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/cohort-analysis"
@@ -447,8 +447,8 @@
       "영업이메일",
       "correo frío B2B"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install cold-email",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/cold-email"
@@ -491,8 +491,8 @@
       "경쟁분석카드",
       "tarjeta de batalla competitiva"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install competitive-battlecard",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/competitive-battlecard"
@@ -536,8 +536,8 @@
       "대안페이지",
       "páginas de alternativas"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install competitor-alternatives",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/competitor-alternatives"
@@ -583,8 +583,8 @@
       "콘텐츠기획",
       "estrategia de contenido"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install content-strategy",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/content-strategy"
@@ -627,8 +627,8 @@
       "카피수정",
       "edición de copy"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install copy-editing",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/copy-editing"
@@ -673,8 +673,8 @@
       "마케팅카피",
       "redacción publicitaria"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install copywriting",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/copywriting"
@@ -721,8 +721,8 @@
       "드립캠페인",
       "secuencia de emails"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install email-sequence",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/email-sequence"
@@ -765,8 +765,8 @@
       "폼전환율",
       "optimización de formularios"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install form-cro",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/form-cro"
@@ -810,8 +810,8 @@
       "엔지니어링마케팅",
       "estrategia de herramienta gratuita"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install free-tool-strategy",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/free-tool-strategy"
@@ -902,8 +902,8 @@
       "성장플라이휠",
       "bucles de crecimiento"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install growth-loops",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/growth-loops"
@@ -946,8 +946,8 @@
       "시장진입전략",
       "movimientos de GTM"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install gtm-motions",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/gtm-motions"
@@ -991,8 +991,8 @@
       "시장출시전략",
       "estrategia de lanzamiento al mercado"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install gtm-strategy",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/gtm-strategy"
@@ -1036,8 +1036,8 @@
       "ICP분석",
       "perfil de cliente ideal"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install ideal-customer-profile",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/ideal-customer-profile"
@@ -1130,8 +1130,8 @@
       "출시전략",
       "estrategia de lanzamiento"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install launch-strategy",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/launch-strategy"
@@ -1180,8 +1180,8 @@
       "리드자석",
       "imán de leads"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install lead-magnets",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/lead-magnets"
@@ -1225,8 +1225,8 @@
       "SaaS마케팅",
       "ideas de marketing"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install marketing-ideas",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/marketing-ideas"
@@ -1269,8 +1269,8 @@
       "소비자심리",
       "psicología del marketing"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install marketing-psychology",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/marketing-psychology"
@@ -1313,8 +1313,8 @@
       "핵심지표",
       "métrica estrella del norte"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install north-star-metric",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/north-star-metric"
@@ -1357,8 +1357,8 @@
       "활성화율최적화",
       "optimización de onboarding"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install onboarding-cro",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/onboarding-cro"
@@ -1448,8 +1448,8 @@
       "랜딩페이지최적화",
       "optimización de conversión de página"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install page-cro",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/page-cro"
@@ -1495,8 +1495,8 @@
       "SEM",
       "publicidad pagada"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install paid-ads",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/paid-ads"
@@ -1586,8 +1586,8 @@
       "업그레이드화면",
       "optimización de paywall"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install paywall-upgrade-cro",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/paywall-upgrade-cro"
@@ -1631,8 +1631,8 @@
       "모달최적화",
       "optimización de popups"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install popup-cro",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/popup-cro"
@@ -1675,8 +1675,8 @@
       "제품차별화",
       "posicionamiento de producto"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install positioning-ideas",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/positioning-ideas"
@@ -1722,8 +1722,8 @@
       "요금체계",
       "estrategia de precios"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install pricing-strategy",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/pricing-strategy"
@@ -1761,8 +1761,8 @@
       "제품포지셔닝",
       "contexto de marketing de producto"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install product-marketing-context",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/product-marketing-context"
@@ -1803,8 +1803,8 @@
       "브랜드네이밍",
       "nombre de producto"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install product-name",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/product-name"
@@ -1847,8 +1847,8 @@
       "대량페이지생성",
       "SEO programático"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install programmatic-seo",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/programmatic-seo"
@@ -1892,8 +1892,8 @@
       "레퍼럴프로그램",
       "programa de referidos"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install referral-program",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/referral-program"
@@ -1939,8 +1939,8 @@
       "리드관리",
       "operaciones de ingresos"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install revops",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/revops"
@@ -1985,8 +1985,8 @@
       "영업자료",
       "habilitación de ventas"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install sales-enablement",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/sales-enablement"
@@ -2029,8 +2029,8 @@
       "구조화데이터",
       "marcado de esquema"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install schema-markup",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/schema-markup"
@@ -2124,8 +2124,8 @@
       "SEO진단",
       "auditoría SEO"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install seo-audit",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/seo-audit"
@@ -2168,8 +2168,8 @@
       "회원가입전환율",
       "optimización de registro"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install signup-flow-cro",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/signup-flow-cro"
@@ -2215,8 +2215,8 @@
       "사이트설계",
       "arquitectura web"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install site-architecture",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/site-architecture"
@@ -2260,8 +2260,8 @@
       "LinkedIn게시물",
       "contenido para redes sociales"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install social-content",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/social-content"
@@ -2304,8 +2304,8 @@
       "밸류프로포지션",
       "declaraciones de propuesta de valor"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install value-prop-statements",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/value-prop-statements"
@@ -2348,8 +2348,8 @@
       "밸류프로포지션설계",
       "diseño de propuesta de valor"
     ],
-    "publishedAt": "2026-03-26",
-    "updatedAt": "2026-03-26",
+    "publishedAt": "2026-03-31",
+    "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install value-proposition",
     "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/value-proposition"
