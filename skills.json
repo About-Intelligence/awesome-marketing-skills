@@ -41,7 +41,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install ab-test-analysis",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/ab-test-analysis"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/ab-test-analysis"
   },
   {
     "slug": "ab-test-setup",
@@ -84,7 +84,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install ab-test-setup",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/ab-test-setup"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/ab-test-setup"
   },
   {
     "slug": "ad-creative",
@@ -129,7 +129,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install ad-creative",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/ad-creative"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/ad-creative"
   },
   {
     "slug": "ai-seo",
@@ -176,7 +176,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install ai-seo",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/ai-seo"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/ai-seo"
   },
   {
     "slug": "analytics-tracking",
@@ -221,7 +221,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install analytics-tracking",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/analytics-tracking"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/analytics-tracking"
   },
   {
     "slug": "backlink-profiler",
@@ -268,7 +268,7 @@
     "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install backlink-profiler",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/backlink-profiler"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/backlink-profiler"
   },
   {
     "slug": "beachhead-segment",
@@ -312,7 +312,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install beachhead-segment",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/beachhead-segment"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/beachhead-segment"
   },
   {
     "slug": "churn-prevention",
@@ -360,7 +360,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install churn-prevention",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/churn-prevention"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/churn-prevention"
   },
   {
     "slug": "cohort-analysis",
@@ -405,7 +405,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install cohort-analysis",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/cohort-analysis"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/cohort-analysis"
   },
   {
     "slug": "cold-email",
@@ -451,7 +451,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install cold-email",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/cold-email"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/cold-email"
   },
   {
     "slug": "competitive-battlecard",
@@ -495,7 +495,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install competitive-battlecard",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/competitive-battlecard"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/competitive-battlecard"
   },
   {
     "slug": "competitor-alternatives",
@@ -540,7 +540,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install competitor-alternatives",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/competitor-alternatives"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/competitor-alternatives"
   },
   {
     "slug": "content-strategy",
@@ -587,7 +587,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install content-strategy",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/content-strategy"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/content-strategy"
   },
   {
     "slug": "copy-editing",
@@ -631,7 +631,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install copy-editing",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/copy-editing"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/copy-editing"
   },
   {
     "slug": "copywriting",
@@ -677,7 +677,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install copywriting",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/copywriting"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/copywriting"
   },
   {
     "slug": "email-sequence",
@@ -725,7 +725,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install email-sequence",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/email-sequence"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/email-sequence"
   },
   {
     "slug": "form-cro",
@@ -769,7 +769,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install form-cro",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/form-cro"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/form-cro"
   },
   {
     "slug": "free-tool-strategy",
@@ -814,7 +814,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install free-tool-strategy",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/free-tool-strategy"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/free-tool-strategy"
   },
   {
     "slug": "geo-visibility-audit",
@@ -862,7 +862,7 @@
     "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install geo-visibility-audit",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/geo-visibility-audit"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/geo-visibility-audit"
   },
   {
     "slug": "growth-loops",
@@ -906,7 +906,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install growth-loops",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/growth-loops"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/growth-loops"
   },
   {
     "slug": "gtm-motions",
@@ -950,7 +950,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install gtm-motions",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/gtm-motions"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/gtm-motions"
   },
   {
     "slug": "gtm-strategy",
@@ -995,7 +995,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install gtm-strategy",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/gtm-strategy"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/gtm-strategy"
   },
   {
     "slug": "ideal-customer-profile",
@@ -1040,7 +1040,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install ideal-customer-profile",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/ideal-customer-profile"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/ideal-customer-profile"
   },
   {
     "slug": "keyword-discovery",
@@ -1087,7 +1087,7 @@
     "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install keyword-discovery",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/keyword-discovery"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/keyword-discovery"
   },
   {
     "slug": "launch-strategy",
@@ -1134,7 +1134,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install launch-strategy",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/launch-strategy"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/launch-strategy"
   },
   {
     "slug": "lead-magnets",
@@ -1184,7 +1184,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install lead-magnets",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/lead-magnets"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/lead-magnets"
   },
   {
     "slug": "marketing-ideas",
@@ -1229,7 +1229,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install marketing-ideas",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/marketing-ideas"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/marketing-ideas"
   },
   {
     "slug": "marketing-psychology",
@@ -1273,7 +1273,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install marketing-psychology",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/marketing-psychology"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/marketing-psychology"
   },
   {
     "slug": "north-star-metric",
@@ -1317,7 +1317,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install north-star-metric",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/north-star-metric"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/north-star-metric"
   },
   {
     "slug": "onboarding-cro",
@@ -1361,7 +1361,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install onboarding-cro",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/onboarding-cro"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/onboarding-cro"
   },
   {
     "slug": "organic-keyword-spy",
@@ -1406,7 +1406,7 @@
     "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install organic-keyword-spy",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/organic-keyword-spy"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/organic-keyword-spy"
   },
   {
     "slug": "page-cro",
@@ -1452,7 +1452,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install page-cro",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/page-cro"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/page-cro"
   },
   {
     "slug": "paid-ads",
@@ -1499,7 +1499,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install paid-ads",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/paid-ads"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/paid-ads"
   },
   {
     "slug": "paid-keyword-spy",
@@ -1546,7 +1546,7 @@
     "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install paid-keyword-spy",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/paid-keyword-spy"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/paid-keyword-spy"
   },
   {
     "slug": "paywall-upgrade-cro",
@@ -1590,7 +1590,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install paywall-upgrade-cro",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/paywall-upgrade-cro"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/paywall-upgrade-cro"
   },
   {
     "slug": "popup-cro",
@@ -1635,7 +1635,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install popup-cro",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/popup-cro"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/popup-cro"
   },
   {
     "slug": "positioning-ideas",
@@ -1679,7 +1679,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install positioning-ideas",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/positioning-ideas"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/positioning-ideas"
   },
   {
     "slug": "pricing-strategy",
@@ -1726,7 +1726,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install pricing-strategy",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/pricing-strategy"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/pricing-strategy"
   },
   {
     "slug": "product-marketing-context",
@@ -1765,7 +1765,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install product-marketing-context",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/product-marketing-context"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/product-marketing-context"
   },
   {
     "slug": "product-name",
@@ -1807,7 +1807,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install product-name",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/product-name"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/product-name"
   },
   {
     "slug": "programmatic-seo",
@@ -1851,7 +1851,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install programmatic-seo",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/programmatic-seo"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/programmatic-seo"
   },
   {
     "slug": "referral-program",
@@ -1896,7 +1896,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install referral-program",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/referral-program"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/referral-program"
   },
   {
     "slug": "revops",
@@ -1943,7 +1943,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install revops",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/revops"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/revops"
   },
   {
     "slug": "sales-enablement",
@@ -1989,7 +1989,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install sales-enablement",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/sales-enablement"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/sales-enablement"
   },
   {
     "slug": "schema-markup",
@@ -2033,7 +2033,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install schema-markup",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/schema-markup"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/schema-markup"
   },
   {
     "slug": "search-content-brief",
@@ -2081,7 +2081,7 @@
     "updatedAt": "2026-03-31",
     "version": "1.0.0",
     "installCommand": "npx skills install search-content-brief",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/search-content-brief"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/search-content-brief"
   },
   {
     "slug": "seo-audit",
@@ -2128,7 +2128,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install seo-audit",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/seo-audit"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/seo-audit"
   },
   {
     "slug": "signup-flow-cro",
@@ -2172,7 +2172,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install signup-flow-cro",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/signup-flow-cro"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/signup-flow-cro"
   },
   {
     "slug": "site-architecture",
@@ -2219,7 +2219,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install site-architecture",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/site-architecture"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/site-architecture"
   },
   {
     "slug": "social-content",
@@ -2264,7 +2264,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install social-content",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/social-content"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/social-content"
   },
   {
     "slug": "value-prop-statements",
@@ -2308,7 +2308,7 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install value-prop-statements",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/value-prop-statements"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/value-prop-statements"
   },
   {
     "slug": "value-proposition",
@@ -2352,6 +2352,6 @@
     "updatedAt": "2026-03-26",
     "version": "1.0.0",
     "installCommand": "npx skills install value-proposition",
-    "sourceUrl": "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/value-proposition"
+    "sourceUrl": "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/value-proposition"
   }
 ]

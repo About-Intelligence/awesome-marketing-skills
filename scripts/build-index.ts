@@ -5,7 +5,7 @@ import { execSync } from "child_process";
 
 const SKILLS_DIR = path.resolve(__dirname, "../skills");
 const OUTPUT_FILE = path.resolve(__dirname, "../skills.json");
-const REPO = "About-Intelligence/awsome-marketing-skills";
+const REPO = "About-Intelligence/awesome-marketing-skills";
 
 interface SkillIndex {
   slug: string;
@@ -61,10 +61,18 @@ function buildIndex(): SkillIndex[] {
     const { data } = matter(raw);
 
     // Validate required fields
-    const required = ["title", "description", "category", "tags", "compatibleModels"];
+    const required = [
+      "title",
+      "description",
+      "category",
+      "tags",
+      "compatibleModels",
+    ];
     const missing = required.filter((f) => !data[f]);
     if (missing.length > 0) {
-      console.warn(`Skipping ${slug}: missing required fields: ${missing.join(", ")}`);
+      console.warn(
+        `Skipping ${slug}: missing required fields: ${missing.join(", ")}`,
+      );
       continue;
     }
 

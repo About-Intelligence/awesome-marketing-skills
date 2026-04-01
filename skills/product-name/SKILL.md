@@ -2,18 +2,29 @@
 title: "Product Name"
 description: "Brainstorm 5 unique, memorable product names with rationale aligned to brand values and target audience."
 category: "Content & Copy"
-tags: ["product","name","when-to-use","prompt","tips-for-best-results"]
-compatibleModels: ["Claude","ChatGPT","Cursor"]
+tags: ["product", "name", "when-to-use", "prompt", "tips-for-best-results"]
+compatibleModels: ["Claude", "ChatGPT", "Cursor"]
 author:
   name: "Pawel Huryn"
   url: "https://github.com/phuryn"
-relatedSlugs: ["positioning-ideas","value-prop-statements","product-marketing-context"]
-i18nTriggers: ["产品命名","品牌取名","プロダクト命名","ネーミング","제품이름짓기","브랜드네이밍","nombre de producto"]
+relatedSlugs:
+  ["positioning-ideas", "value-prop-statements", "product-marketing-context"]
+i18nTriggers:
+  [
+    "产品命名",
+    "品牌取名",
+    "プロダクト命名",
+    "ネーミング",
+    "제품이름짓기",
+    "브랜드네이밍",
+    "nombre de producto",
+  ]
 iconEmoji: "🏷️"
 iconBgColor: "bg-amber-100"
 tier: "community"
 securityRating: "CLEAN"
 ---
+
 # Product Name
 
 Brainstorm unique, memorable product names with rationale aligned to brand values and target audience. Use when naming a new product, rebranding, or exploring name options that strengthen your brand positioning.
@@ -43,6 +54,7 @@ For each name suggestion, provide:
 5. **Domain & Trademark Considerations**: Brief note on availability and potential trademark/domain concerns
 
 Prioritize names that are:
+
 - Easy to pronounce and spell
 - Distinctive and differentiated from competitors
 - Aligned with brand tone and positioning
