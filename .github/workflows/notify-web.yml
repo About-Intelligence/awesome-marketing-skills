@@ -17,4 +17,4 @@ jobs:
           token: ${{ secrets.NEX_STUDIO_DISPATCH_TOKEN }}
           repository: About-Intelligence/nex-studio
           event-type: skills-updated
-          client-payload: '{"source": "awsome-marketing-skills"}'
+          client-payload: '{"source": "awesome-marketing-skills"}'

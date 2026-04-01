@@ -23,8 +23,8 @@ Thanks for contributing to **Awesome Marketing Skills**! This guide covers every
 
 ```bash
 # 1. Fork & clone the repo
-git clone https://github.com/<your-username>/awsome-marketing-skills.git
-cd awsome-marketing-skills
+git clone https://github.com/<your-username>/awesome-marketing-skills.git
+cd awesome-marketing-skills
 
 # 2. Create your skill directory
 mkdir skills/your-skill-slug
@@ -49,7 +49,7 @@ cp templates/SKILL-TEMPLATE.md skills/your-skill-slug/SKILL.md
 
 ### 1. Fork & Clone
 
-Fork [About-Intelligence/awsome-marketing-skills](https://github.com/About-Intelligence/awsome-marketing-skills) and clone your fork locally.
+Fork [About-Intelligence/awesome-marketing-skills](https://github.com/About-Intelligence/awesome-marketing-skills) and clone your fork locally.
 
 ### 2. Create the Skill Directory
 
@@ -252,7 +252,7 @@ publishedAt: "2026-03-10"
 updatedAt: "2026-03-22"
 version: "1.0.0"
 installCommand: "npx skills install copywriting-framework"
-sourceUrl: "https://github.com/About-Intelligence/awsome-marketing-skills/tree/main/skills/copywriting-framework"
+sourceUrl: "https://github.com/About-Intelligence/awesome-marketing-skills/tree/main/skills/copywriting-framework"
 
 # Maintainer-assigned
 iconEmoji: "✍️"

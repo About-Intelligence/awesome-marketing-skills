@@ -1,14 +1,39 @@
 {
-  "name": "awsome-marketing-skills",
+  "name": "awesome-marketing-skills",
   "version": "1.0.0",
   "description": "Open-source AI marketing skills for Claude, ChatGPT, Cursor, and Manus. Browse them at [soku.ai/skills](https://soku.ai/skills).",
-  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "skills": "./bin/cli.mjs",
+    "awesome-marketing-skills": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "skills.json"
+  ],
   "scripts": {
+    "build": "tsx scripts/build-index.ts",
+    "release": "npm run build && git add skills.json && npm version patch && echo '\n  Done! Now run: npm publish --access public --otp=<your-otp>'",
+    "release:minor": "npm run build && git add skills.json && npm version minor && echo '\n  Done! Now run: npm publish --access public --otp=<your-otp>'",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "marketing",
+    "skills",
+    "claude-code",
+    "ai",
+    "seo",
+    "cro",
+    "copywriting",
+    "growth"
+  ],
+  "author": "About Intelligence",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/About-Intelligence/awesome-marketing-skills.git"
+  },
   "devDependencies": {
     "@anthropic-ai/sdk": "^0.80.0",
     "@types/node": "^25.5.0",

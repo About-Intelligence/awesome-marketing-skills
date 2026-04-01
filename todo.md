@@ -2,7 +2,7 @@
 
 ```
 ┌─────────────────────────────────┐       ┌──────────────────────────────┐
-│  awsome-marketing-skills        │       │  nex-studio (apps/web)       │
+│  awesome-marketing-skills        │       │  nex-studio (apps/web)       │
 │  (开源 repo，初期闭源)            │       │                              │
 │                                 │       │  scripts/fetch-skills.ts     │
 │  skills/                        │       │    ↓                         │
@@ -36,22 +36,22 @@
 - [x] 编写 `scripts/build-index.ts` — 解析 frontmatter、校验必填字段、自动填充系统字段（avatarUrl, publishedAt, updatedAt, installCommand, sourceUrl）
 - [x] 配置 `NEX_STUDIO_DISPATCH_TOKEN` secret
   - Fine-grained PAT `nex-studio-dispatch`，scope: `About-Intelligence/nex-studio` Contents R/W
-  - 已添加到 awsome-marketing-skills → Settings → Secrets → Actions（Repository secret）
+  - 已添加到 awesome-marketing-skills → Settings → Secrets → Actions（Repository secret）
 
 ### 2.2 nex-studio 侧对接（在 About-Intelligence/nex-studio 操作）
 
 #### 数据拉取
-- [ ] 编写 `apps/web/scripts/fetch-skills.ts` — 读取 awsome-marketing-skills 的 `skills.json` 获取 slug 列表，逐个拉取 `skills/*/SKILL.md` 到 `.cache/skills/`
+- [ ] 编写 `apps/web/scripts/fetch-skills.ts` — 读取 awesome-marketing-skills 的 `skills.json` 获取 slug 列表，逐个拉取 `skills/*/SKILL.md` 到 `.cache/skills/`
 - [ ] 将 `.cache/skills/` 加入 `apps/web/.gitignore`
 - [ ] `apps/web/package.json` 添加 `"fetch-skills": "tsx scripts/fetch-skills.ts"`
 
 #### 数据读取
 - [ ] 更新 `content/skills.ts:51` — skillsDirectory 改为 `.cache/skills/`，fallback 到 `content/skills/`（本地开发无需 fetch）
-- [ ] 删除 `content/skills/` 下 12 个 demo skill（数据源统一到 awsome-marketing-skills）
+- [ ] 删除 `content/skills/` 下 12 个 demo skill（数据源统一到 awesome-marketing-skills）
 
 #### 构建集成
 - [ ] `apps/web/package.json` build 脚本改为 `"build": "tsx scripts/fetch-skills.ts && next build"`
-- [ ] 新建 `.github/workflows/rebuild-on-skills-update.yml` — 监听 `repository_dispatch` 事件（由 awsome-marketing-skills 发出），触发 staging 重新部署
+- [ ] 新建 `.github/workflows/rebuild-on-skills-update.yml` — 监听 `repository_dispatch` 事件（由 awesome-marketing-skills 发出），触发 staging 重新部署
   - 注意：现有 `build-and-sync-skills.yml` 是同步到 GCS 的，与此无关
   - 现有 `deploy-web-service.yml` 是 push-to-branch 触发的，dispatch workflow 可调用它或独立处理
 
